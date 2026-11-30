@@ -43,6 +43,21 @@ POS01 Vendedor + PIN -> carrinho -> Finalizar -> talão (ou QR) -> TSR02 caixa -
 
 A VD usa sempre o cliente genérico **Geral**. Para facturar a um cliente com NUIT, use **F02 Facturas**.
 
+:::caution Um só carrinho de VD por loja
+A venda aberta na **POS01** é uma só por loja. Todos os aparelhos e todos os utilizadores que abrem a POS01 vêem o mesmo carrinho e mexem no mesmo carrinho.
+
+- **Uma pessoa a vender de cada vez:** use a POS01.
+- **Duas ou mais pessoas a vender ao mesmo tempo:** use **postos**, um posto por caixa. Cada posto tem a sua própria venda. Veja [Vários caixas ao mesmo tempo](#varios-caixas).
+
+Se dois caixas usarem a POS01 ao mesmo tempo, os produtos de dois clientes ficam juntos na mesma venda.
+:::
+
+```
+POS01:  Caixa A e Caixa B -> o mesmo carrinho (um por loja)
+POS03:  Caixa A -> posto "Caixa 1" -> venda só dele
+        Caixa B -> posto "Caixa 2" -> venda só dele
+```
+
 ![Vendedores](/img/guias/pos/POS01_01.webp)
 
 ## POS02 - Venda a Dinheiro Offline {#pos02}
@@ -120,8 +135,31 @@ Antes de começar: crie os postos em **ADM08 Gestão de Postos** (ex.: Mesa 1, C
 
 3. A venda conta para o vendedor que abriu a conta. O dinheiro conta para o vendedor que fecha a conta (ver **ADM06**).
 4. **Cancelar Pedido** apaga um pedido aberto (precisa da permissão de apagar). Um pedido já finalizado não se apaga.
+5. **Novo** (por baixo do **Talão**) abre uma venda nova para o mesmo posto, sem sair deste ecrã. Disponível a partir da versão 2.20.3. Sem carregar em **Novo**, o posto fica livre, como numa mesa de restaurante.
+
+   ![Fecho com o botão Novo](/img/guias/pos/POS03_13_fecho_novo.webp)
 
 ![Mudar vendedor](/img/guias/pos/POS03_10_mudar_vendedor.webp)
+
+### 5. Vários caixas ao mesmo tempo: um posto por caixa {#varios-caixas}
+
+Uma farmácia, um supermercado ou uma loja com dois ou mais caixas deve vender por postos, e não pela POS01. Assim, cada caixa tem a sua venda e os produtos não se misturam.
+
+1. Em **ADM08 Gestão de Postos**, crie um posto por caixa (ex.: **Caixa 1**, **Caixa 2**).
+2. Cada caixa abre a **POS03**, carrega em **Adicionar um Pedido** e escolhe o seu posto.
+
+   ![Um posto por caixa](/img/guias/pos/POS03_15_postos_por_caixa.webp)
+
+3. Junte os produtos, escolha o pagamento e carregue em **Finalizar**. A venda fica registada como **VD**, com número, e entra nos relatórios e no fecho de caixa como uma venda a dinheiro.
+4. Carregue em **Novo** para atender o cliente seguinte no mesmo posto. O ecrã mostra logo uma venda vazia.
+
+   ![Venda nova no mesmo posto](/img/guias/pos/POS03_14_novo_mesma_pagina.webp)
+
+Regras a ter em conta:
+
+- **Um aparelho por posto.** Se dois aparelhos abrirem o mesmo posto, vêem a mesma venda.
+- Se outro aparelho já abriu o posto, **Novo** entra nessa venda. Não cria uma segunda.
+- Sem internet, **Novo** mostra um aviso e o talão continua no ecrã. Carregue outra vez quando a internet voltar.
 
 :::tip Ideias de uso
 - **Restaurante e bar:** um posto por mesa, cozinha e bar com filtros de categoria diferentes.

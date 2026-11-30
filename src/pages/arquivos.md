@@ -26,6 +26,7 @@ Todos os guias em PDF, para descarregar e imprimir.
 | Automações (INSS Guias) | 2 | 0,3 MB | [Descarregar](/pdf/buinoz-guia-automacoes.pdf) |
 | Administração | 4 | 0,2 MB | [Descarregar](/pdf/buinoz-guia-administracao.pdf) |
 | Buinoz apresentacao microcredito | 14 | 1,2 MB | [Descarregar](/pdf/buinoz-apresentacao-microcredito.pdf) |
+| Buinoz aula contabilidade apresentacao | 28 | 2,2 MB | [Descarregar](/pdf/buinoz-aula-contabilidade-apresentacao.pdf) |
 | Buinoz contabilidade cenarios | 33 | 5,3 MB | [Descarregar](/pdf/buinoz-contabilidade-cenarios.pdf) |
 | Buinoz contabilidade passo a passo | 14 | 1,5 MB | [Descarregar](/pdf/buinoz-contabilidade-passo-a-passo.pdf) |
 | Buinoz lista mensal contabilidade | 1 | 0,1 MB | [Descarregar](/pdf/buinoz-lista-mensal-contabilidade.pdf) |

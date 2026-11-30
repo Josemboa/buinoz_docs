@@ -7,6 +7,26 @@ sidebar_position: 0.5
 
 O que há de novo e o que melhorou em cada versão do Buinoz.
 
+## Versão 2.20.4
+
+- **Venda a Dinheiro sem internet (POS02)**: o botão Mudar Vendedor funciona sem rede. O PIN é validado no aparelho.
+- **Número do documento**: a venda fechada sem rede mostra o número real quando chega ao servidor. O talão reimpresso também.
+- **Ordem dos números**: as vendas feitas sem rede são enviadas da mais antiga para a mais nova.
+- **Venda fechada**: depois de Mudar Vendedor, a venda fechada já não aparece como aberta.
+- **Mesas**: trocar de mesa abre a conta dessa mesa.
+- **Subscrição no menu**: os funcionários de uma loja com subscrição já não vêem "Teste grátis".
+
+## Versão 2.20.3
+
+- **Posto com botão Novo (POS03)**: depois de fechar a venda, **Novo** abre uma venda nova no mesmo posto, sem sair do ecrã. Serve para lojas com vários caixas: um posto por caixa. Veja [Vários caixas ao mesmo tempo](/pos#varios-caixas).
+- **Pedido vazio no posto**: um pedido sem produtos já não pode ser finalizado. Quem o abriu pode cancelá-lo.
+- **Troco depois de finalizar**: no posto e na venda a dinheiro offline, o troco continua no ecrã depois de fechar a venda.
+- **Venda a dinheiro offline (POS02)**: o botão **Novo** abre logo um carrinho novo, sem pergunta.
+
+## Versão 2.19.10
+
+- **Número de lote obrigatório (CD02 e entradas de stock)**: ao escolher **lote novo** na quantidade de um produto, o Buinoz já não deixa gravar sem o número do lote. Mostra o aviso **Indique o número do lote.** e não fecha a janela. Antes, a quantidade ficava gravada e o lote não era criado. O número do lote costuma vir na factura do fornecedor.
+
 ## Versão 2.19.7
 
 - **Modelo A com as compras (F14)**: os campos 07 (existências) e 08 (outros bens e serviços) passam a ter o IVA das compras (CD02) e das despesas (CD03) do mês. Antes ficavam a zero e o IVA a entregar saía a mais. Entradas de stock não são compras e não entram.
