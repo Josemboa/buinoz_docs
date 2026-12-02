@@ -5,7 +5,7 @@ sidebar_position: 13
 
 import YouTube from '@site/src/components/YouTube';
 
-# Administração (ADM01 - ADM16)
+# Administração (ADM01 - ADM18)
 
 A base do sistema: lojas, utilizadores, funções (permissões), vendedores, postos, câmbios, licença e séries de documentos. Tudo o resto depende destas definições, por isso só os administradores devem ter acesso completo.
 
@@ -16,7 +16,6 @@ A base do sistema: lojas, utilizadores, funções (permissões), vendedores, pos
 <YouTube id="BlwvdgTq9gg" title="Sessão 1: Gestão de utilizadores e Roles" />
 
 
-> Este guia ainda não tem imagens.
 
 ```
 Conta (e-mail) -> Loja (ADM01) -> Utilizador na loja (ADM04) -> Função com permissões (ADM05)
@@ -101,6 +100,42 @@ As séries de numeração de cada tipo de documento (FA, VD, PO, EX...) por loja
 ## ADM16 - Trocar Proprietário {#adm16}
 
 Passa a propriedade da loja para outra conta.
+
+## ADM18 - Logotipo e Carimbo {#adm18}
+
+Põe o carimbo da loja e o logotipo nos documentos que saem para clientes, fornecedores e AT. Só o **dono da loja** vê este ecrã e só ele grava. Os outros utilizadores vêem o resultado nos documentos.
+
+### Criar o carimbo
+
+1. Abra **ADM18** e escolha **Criar no Buinoz**.
+2. Escolha **Redondo** ou **Rectangular**.
+3. Confirme o **Nome** e o **NUIT**. No centro do redondo, escolha **Logotipo**, **Iniciais** ou **Vazio**.
+4. Escolha a **cor** (azul, preto, vermelho ou verde).
+5. Carregue em **Guardar**.
+
+![Criar o carimbo no Buinoz](/img/guias/administracao/adm18_01_criar.webp)
+
+### Carregar a imagem do carimbo
+
+Se a loja já tem um carimbo em papel, carimbe uma folha branca, tire uma foto e escolha **Carregar imagem**. Deixe marcado **Tirar o fundo branco**: sem isto o carimbo tapa o documento. O melhor resultado é uma imagem quadrada.
+
+![Carregar a imagem do carimbo](/img/guias/administracao/adm18_02_carregar.webp)
+
+### Onde usar
+
+A tabela **Onde usar** diz em que documentos sai o **Logotipo** e o **Carimbo**: Factura, Venda a Dinheiro (A4), Cotação, Nota de Crédito, Recibo, Extrato de Cliente (F05), Guia de Remessa (F11), Transferência entre armazéns, Ordem de Compra, F12, Modelo A (F14) e Microcrédito. Marque, desmarque e carregue em **Guardar**. Os próximos documentos já saem assim.
+
+![Onde usar o logotipo e o carimbo](/img/guias/administracao/adm18_03_onde_usar.webp)
+
+No documento, o carimbo sai com o texto **Carimbo** por baixo. Sem carimbo ligado, os modelos que já tinham a linha **Assinatura e Carimbo** ficam como antes, para assinar à mão.
+
+![Factura com logotipo e carimbo](/img/guias/administracao/adm18_04_factura.webp)
+
+:::note
+- O talão da impressora térmica não leva carimbo.
+- O carimbo digital é uma imagem: vale como assinatura simples, não como assinatura electrónica certificada.
+- Sem internet, o ADM18 não grava e avisa. Tente de novo quando tiver rede.
+:::
 
 ## ADM10 - Admin {#adm10}
 

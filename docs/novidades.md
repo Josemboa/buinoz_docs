@@ -7,6 +7,13 @@ sidebar_position: 0.5
 
 O que há de novo e o que melhorou em cada versão do Buinoz.
 
+## Versão 2.20.5
+
+- **Logotipo e Carimbo (ADM18)**: o dono da loja cria o carimbo no Buinoz (redondo ou rectangular, quatro cores) ou carrega a foto do carimbo em papel. Depois escolhe em que documentos sai o logotipo e o carimbo: facturas, vendas a dinheiro A4, cotações, notas de crédito, recibos, extratos, guias, transferências, ordens de compra, F12, Modelo A e Microcrédito. Veja [ADM18](/administracao#adm18).
+- **Texto "Carimbo"**: com o carimbo ligado, o documento mostra o carimbo e o texto **Carimbo**. Sem carimbo, fica a linha **Assinatura e Carimbo** como antes.
+- **Visto "Logo" nos Detalhes**: segue a escolha da loja para aquele tipo de documento. Só o dono o muda.
+- **Declaração de inexistência de documentos (F12)**: nos períodos sem documentos, o F12 gera a declaração. Pode escolher vários tipos de documento (VD e FA por defeito).
+
 ## Versão 2.20.4
 
 - **Venda a Dinheiro sem internet (POS02)**: o botão Mudar Vendedor funciona sem rede. O PIN é validado no aparelho.
