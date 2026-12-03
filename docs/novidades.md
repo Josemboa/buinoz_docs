@@ -7,6 +7,21 @@ sidebar_position: 0.5
 
 O que há de novo e o que melhorou em cada versão do Buinoz.
 
+## Versão 2.20.6
+
+- **Facturas com várias páginas (transporte)**: quando a factura tem 2 ou mais páginas, o fim de cada página mostra **A transportar:** com a soma, sem IVA, das linhas já impressas. A página seguinte começa com **Transportado:** e o mesmo valor, por cima da tabela de artigos. O valor acumula de página em página. Totais, notas e carimbo continuam só na última página. Uma factura de uma só página fica igual. Vale para os modelos Clássico, Simples, Moderno, Moderno Boldado, Minimalista e Comercial.
+
+  ```
+  Página 1                  Página 2                  Página 3
+                            Transportado:  74 100,00  Transportado: 124 100,00
+  linhas 1 a 11             linhas 12 a 22            linhas 23 a 24
+  A transportar: 74 100,00  A transportar: 124 100,00 Subtotal / IVA / TOTAL
+  ```
+
+- **Preço com 4 casas quando é preciso**: se o preço unitário não é exacto com 2 casas (por exemplo, um preço convertido para USD ou um preço gravado com 4 casas), o PDF mostra até 4 casas. Assim, preço × quantidade dá o total da linha. Exemplo: 10 000,00 MT a 66 MT/USD = 151,5152 USD; × 2 = 303,03 USD. Nenhum total muda.
+- **Incidência do IVA certa**: no Resumo do IVA, a **Incidência** passa a somar só as linhas com IVA. As linhas isentas aparecem numa linha nova, **Isento**. Assim, Incidência × taxa = Total IVA.
+- **Letra da tabela**: as linhas da tabela de artigos (do Item ao Total) ficam com letra mais pequena do que os totais. O TOTAL continua a ser o valor maior.
+
 ## Versão 2.20.5
 
 - **Logotipo e Carimbo (ADM18)**: o dono da loja cria o carimbo no Buinoz (redondo ou rectangular, quatro cores) ou carrega a foto do carimbo em papel. Depois escolhe em que documentos sai o logotipo e o carimbo: facturas, vendas a dinheiro A4, cotações, notas de crédito, recibos, extratos, guias, transferências, ordens de compra, F12, Modelo A e Microcrédito. Veja [ADM18](/administracao#adm18).
