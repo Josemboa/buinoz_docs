@@ -9,6 +9,20 @@
     ],
     "rewrites": [
       {
+        "source": "/sair",
+        "run": {
+          "serviceId": "novidades-email",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/pre-visualizar",
+        "run": {
+          "serviceId": "novidades-email",
+          "region": "us-central1"
+        }
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }
