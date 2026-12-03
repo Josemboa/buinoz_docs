@@ -18,14 +18,24 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
   A transportar: 74 100,00  A transportar: 124 100,00 Subtotal / IVA / TOTAL
   ```
 
+  ![Fim da página 1: A transportar](/img/novidades/2-20-6-a-transportar.png)
+
+  ![Início da página 2: Transportado](/img/novidades/2-20-6-transportado.png)
+
 - **Preço com 4 casas quando é preciso**: se o preço unitário não é exacto com 2 casas (por exemplo, um preço convertido para USD ou um preço gravado com 4 casas), o PDF mostra até 4 casas. Assim, preço × quantidade dá o total da linha. Exemplo: 10 000,00 MT a 66 MT/USD = 151,5152 USD; × 2 = 303,03 USD. Nenhum total muda.
 - **Incidência do IVA certa**: no Resumo do IVA, a **Incidência** passa a somar só as linhas com IVA. As linhas isentas aparecem numa linha nova, **Isento**. Assim, Incidência × taxa = Total IVA.
+
+  ![Resumo do IVA com Incidência e Isento](/img/novidades/2-20-6-incidencia-isento.png)
 - **Letra da tabela**: as linhas da tabela de artigos (do Item ao Total) ficam com letra mais pequena do que os totais. O TOTAL continua a ser o valor maior.
 
 ## Versão 2.20.5
 
 - **Logotipo e Carimbo (ADM18)**: o dono da loja cria o carimbo no Buinoz (redondo ou rectangular, quatro cores) ou carrega a foto do carimbo em papel. Depois escolhe em que documentos sai o logotipo e o carimbo: facturas, vendas a dinheiro A4, cotações, notas de crédito, recibos, extratos, guias, transferências, ordens de compra, F12, Modelo A e Microcrédito. Veja [ADM18](/administracao#adm18).
+
+  ![Onde usar o logotipo e o carimbo](/img/novidades/2-20-5-onde-usar.png)
 - **Texto "Carimbo"**: com o carimbo ligado, o documento mostra o carimbo e o texto **Carimbo**. Sem carimbo, fica a linha **Assinatura e Carimbo** como antes.
+
+  ![Factura com o carimbo da loja](/img/novidades/2-20-5-factura-carimbo.png)
 - **Visto "Logo" nos Detalhes**: segue a escolha da loja para aquele tipo de documento. Só o dono o muda.
 - **Declaração de inexistência de documentos (F12)**: nos períodos sem documentos, o F12 gera a declaração. Pode escolher vários tipos de documento (VD e FA por defeito).
 
