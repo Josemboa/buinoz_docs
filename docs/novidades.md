@@ -32,6 +32,8 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
 
 - **Logotipo e Carimbo (ADM18)**: o dono da loja cria o carimbo no Buinoz (redondo ou rectangular, quatro cores) ou carrega a foto do carimbo em papel. Depois escolhe em que documentos sai o logotipo e o carimbo: facturas, vendas a dinheiro A4, cotações, notas de crédito, recibos, extratos, guias, transferências, ordens de compra, F12, Modelo A e Microcrédito. Veja [ADM18](/administracao#adm18).
 
+  ![Criar o carimbo no Buinoz](/img/novidades/2-20-5-criar-carimbo.png)
+
   ![Onde usar o logotipo e o carimbo](/img/novidades/2-20-5-onde-usar.png)
 - **Texto "Carimbo"**: com o carimbo ligado, o documento mostra o carimbo e o texto **Carimbo**. Sem carimbo, fica a linha **Assinatura e Carimbo** como antes.
 
