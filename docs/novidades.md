@@ -44,6 +44,8 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
 ## Versão 2.20.4
 
 - **Venda a Dinheiro sem internet (POS02)**: o botão Mudar Vendedor funciona sem rede. O PIN é validado no aparelho.
+
+  ![Escolher o vendedor na venda a dinheiro offline](/img/novidades/2-20-4-vendedor-pos02.png)
 - **Número do documento**: a venda fechada sem rede mostra o número real quando chega ao servidor. O talão reimpresso também.
 - **Ordem dos números**: as vendas feitas sem rede são enviadas da mais antiga para a mais nova.
 - **Venda fechada**: depois de Mudar Vendedor, a venda fechada já não aparece como aberta.
@@ -53,6 +55,10 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
 ## Versão 2.20.3
 
 - **Posto com botão Novo (POS03)**: depois de fechar a venda, **Novo** abre uma venda nova no mesmo posto, sem sair do ecrã. Serve para lojas com vários caixas: um posto por caixa. Veja [Vários caixas ao mesmo tempo](/pos#varios-caixas).
+
+  ![Fecho da venda com o botão Novo](/img/novidades/2-20-3-fecho-novo.png)
+
+  ![Um posto por caixa](/img/novidades/2-20-3-um-posto-por-caixa.png)
 - **Pedido vazio no posto**: um pedido sem produtos já não pode ser finalizado. Quem o abriu pode cancelá-lo.
 - **Troco depois de finalizar**: no posto e na venda a dinheiro offline, o troco continua no ecrã depois de fechar a venda.
 - **Venda a dinheiro offline (POS02)**: o botão **Novo** abre logo um carrinho novo, sem pergunta.
