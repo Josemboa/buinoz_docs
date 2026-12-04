@@ -23,6 +23,8 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
   ![Início da página 2: Transportado](/img/novidades/2-20-6-transportado.png)
 
 - **Preço com 4 casas quando é preciso**: se o preço unitário não é exacto com 2 casas (por exemplo, um preço convertido para USD ou um preço gravado com 4 casas), o PDF mostra até 4 casas. Assim, preço × quantidade dá o total da linha. Exemplo: 10 000,00 MT a 66 MT/USD = 151,5152 USD; × 2 = 303,03 USD. Nenhum total muda.
+
+  ![Preços com 4 casas em USD: preço × quantidade = total](/img/novidades/2-20-6-preco-4-casas.png)
 - **Incidência do IVA certa**: no Resumo do IVA, a **Incidência** passa a somar só as linhas com IVA. As linhas isentas aparecem numa linha nova, **Isento**. Assim, Incidência × taxa = Total IVA.
 
   ![Resumo do IVA com Incidência e Isento](/img/novidades/2-20-6-incidencia-isento.png)
@@ -39,7 +41,11 @@ O que há de novo e o que melhorou em cada versão do Buinoz.
 
   ![Factura com o carimbo da loja](/img/novidades/2-20-5-factura-carimbo.png)
 - **Visto "Logo" nos Detalhes**: segue a escolha da loja para aquele tipo de documento. Só o dono o muda.
+
+  ![Visto Logo nos Detalhes](/img/novidades/2-20-5-visto-logo.png)
 - **Declaração de inexistência de documentos (F12)**: nos períodos sem documentos, o F12 gera a declaração. Pode escolher vários tipos de documento (VD e FA por defeito).
+
+  ![Declaração de inexistência de documentos](/img/novidades/2-20-5-f12-declaracao.png)
 
 ## Versão 2.20.4
 
