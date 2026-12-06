@@ -7,6 +7,12 @@ sidebar_position: 0.5
 
 O que há de novo e o que melhorou em cada versão do Buinoz.
 
+## Versão 2.20.7
+
+- **Vendas de Dias Anteriores (POS07)**: ecrã novo para registar vendas feitas fora do sistema, por exemplo quando a loja fica sem energia. Escolhe o dia da venda (só dias do mês actual, antes de hoje), os produtos e o pagamento. A venda fica com a data desse dia e com a marca **Entrada posterior** na lista e no PDF. O stock é verificado como na venda normal. Só o dono ou quem pode emitir Notas de Crédito usa este ecrã. Veja [POS07](/pos#pos07).
+
+  ![Venda de um dia anterior](/img/guias/pos/POS07_01_venda.webp)
+
 ## Versão 2.20.6
 
 - **Facturas com várias páginas (transporte)**: quando a factura tem 2 ou mais páginas, o fim de cada página mostra **A transportar:** com a soma, sem IVA, das linhas já impressas. A página seguinte começa com **Transportado:** e o mesmo valor, por cima da tabela de artigos. O valor acumula de página em página. Totais, notas e carimbo continuam só na última página. Uma factura de uma só página fica igual. Vale para os modelos Clássico, Simples, Moderno, Moderno Boldado, Minimalista e Comercial.

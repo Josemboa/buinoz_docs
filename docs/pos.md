@@ -5,7 +5,7 @@ sidebar_position: 5
 
 import YouTube from '@site/src/components/YouTube';
 
-# POS e Tesouraria (POS01 - POS05, TSR01 - TSR05)
+# POS e Tesouraria (POS01 - POS07, TSR01 - TSR05)
 
 [Descarregar este guia em PDF](/pdf/buinoz-guia-pos.pdf)
 
@@ -246,6 +246,47 @@ Nas marcações abertas, carregue em **WhatsApp**. O Buinoz abre o WhatsApp com 
 :::tip Depois da marcação
 A marcação não cobra. Para cobrar, abra a conta na cadeira ou mesa em **POS03** e junte os serviços.
 :::
+
+## POS07 - Vendas de Dias Anteriores {#pos07}
+
+Use este ecrã para registar vendas que fez fora do sistema. Exemplo: a loja ficou sem energia e as vendas foram anotadas em papel. Cada venda fica com a data do dia em que aconteceu.
+
+**Regras**
+
+- Só escolhe a data, sem hora. A venda fica às 00:00 desse dia.
+- Só aceita dias do mês actual, antes de hoje. No dia 1 do mês não há dias para escolher.
+- Só pode usar este ecrã o dono da loja ou quem tem a permissão para emitir Notas de Crédito.
+- O stock é verificado como na POS01. Sem stock suficiente, a venda não é lançada.
+- O número do documento é o seguinte da série, no dia em que lança a venda.
+- A venda não entra na caixa aberta (TSR02). O dinheiro já foi recebido no dia da venda.
+
+```
+POS07 -> escolher o dia -> produtos e quantidades -> pagamento -> Lançar venda
+      -> VD com a data do dia escolhido + marca "Entrada posterior <hoje>"
+```
+
+**Passos**
+
+1. Abra **POS07**. Carregue em **Escolher o dia da venda** e escolha o dia.
+2. Escolha o **Pagamento** (Numerário, POS, Mpesa, Emola, Mkesh ou Banco).
+3. Procure cada produto pelo nome, código ou código de barras. Toque no produto para o juntar. Escreva a quantidade em **Qtd**.
+
+   ![Venda de um dia anterior](/img/guias/pos/POS07_01_venda.webp)
+4. Carregue em **Lançar venda** e confirme.
+
+   ![Confirmar a venda](/img/guias/pos/POS07_02_confirmar.webp)
+
+**Onde aparece a marca**
+
+A venda fica com o título **Entrada posterior** e o dia em que foi lançada. Nas Notas fica a frase completa, por exemplo: "Venda manual de 04-12-2026. Entrada feita em dia posterior (06-12-2026)." O título não se pode mudar em **F06 Observações**.
+
+![Marca na lista I02](/img/guias/pos/POS07_03_lista_i02.webp)
+
+![Marca no PDF](/img/guias/pos/POS07_04_pdf_marca.webp)
+
+**Se errar**
+
+Uma venda lançada não se edita. Anule-a com Nota de Crédito (**F08**) e lance de novo com o dia certo.
 
 ## TSR01 - Painel de Tesouraria {#tsr01}
 
